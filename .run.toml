@@ -1,0 +1,6 @@
+version = 1
+default_profile = "default"
+command = "bun jest"
+
+[profiles.default]
+command = "bun jest"
